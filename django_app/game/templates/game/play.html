@@ -1,0 +1,4 @@
+<h2>{{ page.text }}</h2>
+{% for choice in page.choices %}
+<a href="/play/{{ choice.next_page_id }}/?story_id={{ story_id }}">{{ choice.text }}</a><br><br>
+{% endfor %}
